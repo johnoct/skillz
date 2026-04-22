@@ -1,0 +1,11 @@
+{
+  "name": "godtier",
+  "version": "0.1.0",
+  "description": "Make the highest quality, evidence-based decision possible on whatever is being discussed. Spins up specialized review teams, demands evidence over opinion, and delivers an opinionated verdict with must-fix vs. should-consider items.",
+  "author": {
+    "name": "johnoct"
+  },
+  "homepage": "https://github.com/johnoct/skillz",
+  "repository": "https://github.com/johnoct/skillz",
+  "license": "MIT"
+}

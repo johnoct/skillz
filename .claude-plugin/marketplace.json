@@ -1,0 +1,16 @@
+{
+  "name": "skillz",
+  "owner": {
+    "name": "johnoct",
+    "email": "johnoctubre7@gmail.com"
+  },
+  "description": "johnoct's personal toolkit of Claude Code plugins — decision-making, review, and workflow tooling.",
+  "plugins": [
+    {
+      "name": "godtier",
+      "source": "./godtier",
+      "description": "Highest-quality, evidence-based decision making with adversarial review teams.",
+      "version": "0.1.0"
+    }
+  ]
+}
